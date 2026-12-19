@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"declaration": true,
+		"lib": ["ESNext"],
+		"module": "nodenext",
+		"rootDir": "src",
+		"outDir": "lib",
+		"sourceMap": true,
+		"strict": true,
+		"types": ["node"]
+	},
+	"include": ["src/**/*.ts"]
+}
